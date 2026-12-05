@@ -1,5 +1,5 @@
 # Mini Project SQL -- TheLook E-commerce
-
+ 
 ## Deskripsi Proyek
 
 Mini project ini menggunakan **Google BigQuery** dan dataset publik
